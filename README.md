@@ -8,9 +8,9 @@ The funniest, most painfully accurate one-line warning label that should come pr
 
 The label:
 
-> WARNING: At 3:12 AM, will replay one embarrassing moment from 2014 in high definition.
+> WARNING: At 3:12 AM, replays your most embarrassing moment from 2014 in high definition.
 
-One concrete human hazard (the 3 AM replay of a single old embarrassment), anchored on two specific details (3:12 AM, 2014), ending on the image — the memory replaying in high definition. 14 words, 86 characters, one line of plain text.
+One concrete human hazard (the 3 AM replay of your most embarrassing moment), anchored on two specific details (3:12 AM, 2014), ending on the image — the memory replaying in high definition. 14 words, 88 characters, one line of plain text.
 
 ## Run it
 
